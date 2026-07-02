@@ -1,0 +1,144 @@
+.bg-img1 {
+    background-color: #000;
+    background-size: cover;
+    background-image: url(...);
+}
+
+.bg-img2 {
+    background-color: #000;
+    background-size: cover;
+    background-image: url(...);
+}
+
+.bg-img3 {
+    background-color: #000;
+    background-size: cover;
+    background-image: url(...);
+}
+
+.d-flex {
+    width: 300px;
+    float: right;
+}
+
+.container-fluid {
+    background-color: #000000;
+    gap: 20px;
+    font-size: large;
+    margin-bottom: 0;
+    
+}
+
+
+.nav-item {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.navbar>.container .navbar-brand, .navbar>.container-fluid .navbar-brand {
+    font-size: x-large;
+}
+
+
+
+.navbar.navbar-expand-lg.navbar-dark.bg-light {
+    margin-bottom: 0;
+    
+    height: 70px;
+}
+
+.form-control.me-2 {
+    margin-top: 6px;
+}
+
+.btn.btn-outline-success {
+    margin-top: 6px;
+    border: 1px solid rgb(0, 84, 24);
+}
+
+.container {
+    width: 100%;
+    margin: 0;
+}
+
+.left-footer {
+    display: flex;
+    gap: 10px;
+    margin-left: 100px;
+}
+
+.right-footer {
+    margin-right: 100px;
+}
+
+.div-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+}
+
+
+
+.img {
+    width: 100%;
+    z-index: -1;
+    position: relative;
+}
+
+.carousel-inner {
+    width: 2000;
+    position: relative;
+    z-index: -2;
+}
+
+.button {
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 18px;
+    background-color: rgb(0, 157, 255);
+    color: white;
+    font-family: sans-serif;
+    border: none;
+    
+    cursor: pointer;
+
+}
+
+.button:hover {
+    background-color: #00caee; /* Change background on hover */
+    color: #000000; /* Change text color on hover */
+    transform: scale(1.05); /* Add slight zoom effect */
+}
+
+.p-info {
+    font-size: 16px;
+}
+
+.info {
+    color: #ffffff;
+    position: absolute;
+    top: 50%;
+    left: 44%;
+    transform: translate(-50%, -50%); /* Moves it back by 50% of its width and height */
+    z-index: 10;
+    height: 100px;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
